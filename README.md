@@ -1,4 +1,5 @@
 # DOT2015_individual_project
+Yüklemeyi beceremediğim için AI'dan yardım alınmıştır.
 
 A side-scrolling 2D platformer made with Unity 6.
 Collect coins, jump on the Erlik enemies and reach the flag before the time runs out.
